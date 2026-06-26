@@ -1,0 +1,7 @@
+node_modules
+.next
+dist
+coverage
+venv
+*.tsbuildinfo
+pnpm-lock.yaml
